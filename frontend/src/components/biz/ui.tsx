@@ -34,7 +34,7 @@ export function Unavailable({ what, children }: { what: string; children?: React
 
 export function DemoNote({ children }: { children?: ReactNode }) {
   if (!DEMO) return null
-  return <div className="demo-note"><span className="mockbadge">演示</span>{children ?? '业务模块连接本机 8877 内存演示服务，与今日工作台的浏览器内样例是两套独立数据，ID 互不对应。'}</div>
+  return <div className="demo-note"><span className="mockbadge">演示</span>{children ?? '当前为浏览器内纯前端 Mock 演示模式（全量虚构数据，无外网请求），交互修改仅保存在本次页面内存中，刷新即重置。'}</div>
 }
 
 export function ErrorBox({ error, onRetry, compact }: { error: string; onRetry?: () => void; compact?: boolean }) {

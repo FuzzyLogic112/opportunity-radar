@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary
+
+# Exclude auto-generated OpenAPI schemas, demo fixtures, and lockfiles from GitHub Linguist stats
+handOff/openapi.json linguist-generated=true
+handOff/demo.json linguist-generated=true
+handOff/schema.ts linguist-generated=true
+frontend/src/services/business/schema.ts linguist-generated=true
+frontend/package-lock.json linguist-generated=true

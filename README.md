@@ -4,9 +4,35 @@
 > Local-first full-stack freelance opportunity discovery, verification, net-hourly-rate estimation, and CRM/ledger workbench.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB)
-![Django 5 + DRF](https://img.shields.io/badge/Backend-Django%205%20%2B%20DRF%20%2B%20Celery-092E20)
-![React 19 + Vite 7](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript%20%2B%20Vite%207-61DAFB)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-6366f1?logo=githubpages&logoColor=white)](https://fuzzylogic112.github.io/opportunity-radar/)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![Django 5 + DRF](https://img.shields.io/badge/Backend-Django%205%20%2B%20DRF%20%2B%20Celery-092E20?logo=django&logoColor=white)
+![React 19 + Vite 7](https://img.shields.io/badge/Frontend-React%2019%20%2B%20TypeScript%20%2B%20Vite%207-61DAFB?logo=react&logoColor=black)
+
+> **在线体验前端工作台（GitHub Pages Mock 演示，全量 9 页面可交互，无需后端）**：  
+> 👉 **https://fuzzylogic112.github.io/opportunity-radar/**
+
+---
+
+## 界面预览
+
+### 今日工作台（深色模式）
+![今日工作台（深色模式）](docs/screenshots/workbench-dark.png)
+
+### 核心视图一览
+
+| 订单列表 · 实时报价计算器与话术面板 | 每日候选审核 · AI 辅助草稿核验 |
+| :---: | :---: |
+| ![报价计算器与话术面板](docs/screenshots/workbench-quote.png) | ![每日候选审核](docs/screenshots/review-audit.png) |
+| **经营总览 · 实收台账与来源净利润** | **今日工作台（浅色主题）** |
+| ![经营总览](docs/screenshots/dashboard-overview.png) | ![浅色主题工作台](docs/screenshots/workbench-light.png) |
+
+<details>
+<summary>📱 展开查看移动端自适应视图</summary>
+<p align="center">
+  <img src="docs/screenshots/mobile-workbench.png" alt="移动端自适应工作台" width="320" />
+</p>
+</details>
 
 ---
 
@@ -70,7 +96,10 @@ flowchart LR
 
 ## 快速开始
 
-### 方式一：10 秒体验前端 Mock 工作台（无需数据库）
+### 方式一：在线或本地 10 秒体验前端 Mock 工作台（无需数据库）
+
+- **直接在线体验（推荐）**：访问 GitHub Pages 演示站 [https://fuzzylogic112.github.io/opportunity-radar/](https://fuzzylogic112.github.io/opportunity-radar/)，自动以演示访客进入，全量 9 个页面（今日工作台、采集中心、候选审核、全部订单、客户管理、收支台账、经营总览、通知中心、策略设置）均在浏览器内存 Mock 中完整可交互，不产生外网请求。
+- **本地启动 Mock 模式**：
 
 ```bash
 cd frontend
@@ -78,7 +107,7 @@ npm install
 npm run dev:mock
 ```
 
-打开浏览器访问 `http://localhost:5173`，使用预填演示账号即可体验完整工作台、筛选排序、评分计算、看板联动与模拟实时更新。
+打开浏览器访问 `http://localhost:5173`，即可在本地体验完整前端工作台、筛选排序、评分计算、审核草稿、看板联动与模拟实时更新。
 
 ### 方式二：Docker Compose 一键全栈部署（推荐）
 

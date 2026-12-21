@@ -1,5 +1,6 @@
 import { env } from '@/config/env'
 import { tokenStore } from '@/services/auth/tokenStore'
+import { mockBusinessFetch } from '@/services/mock/mockBusinessFetch'
 import { createRadar, RadarError } from './client'
 import { createBusiness } from './operations'
 
@@ -24,5 +25,7 @@ const sessionFetch: typeof fetch = async (input, init) => {
   return response
 }
 
-const request = env.isMock ? createRadar('http://127.0.0.1:8877') : createRadar('', sessionFetch)
+const request = import.meta.env.VITE_DATA_SOURCE === 'mock'
+  ? createRadar('', mockBusinessFetch)
+  : createRadar('', sessionFetch)
 export const business = createBusiness(request)
