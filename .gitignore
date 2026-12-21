@@ -1,0 +1,27 @@
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+private/
+
+# Local runtimes & Python virtualenvs
+runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+celerybeat*
+
+# Frontend dependencies & build outputs
+web-dist/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-preview/
+
+# Logs, archives, OS files
+*.log
+*.pid
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+.git
+.env
+.env.local
+private
+runtime
+.venv
+web-dist
+frontend/node_modules
+frontend/dist
+frontend/dist-preview
+handOff
+*.log
+*.pid
+*.zip
+__pycache__
+**/__pycache__

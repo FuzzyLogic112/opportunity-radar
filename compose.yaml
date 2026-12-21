@@ -1,0 +1,52 @@
+name: radar-v3
+x-app: &app
+  build: .
+  env_file: .env
+  environment:
+    PGHOST: db
+    PGPORT: '5432'
+    REDIS_HOST: redis:6379
+  volumes:
+    - ./private/docker:/app/private
+  restart: unless-stopped
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: radar
+      POSTGRES_DB: radar
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U radar"]
+      interval: 5s
+      retries: 15
+    restart: unless-stopped
+  redis:
+    image: redis:8
+    command: ["redis-server","--appendonly","yes","--requirepass","${REDIS_PASSWORD:?}"]
+    volumes: [cache:/data]
+    restart: unless-stopped
+  init:
+    <<: *app
+    restart: "no"
+    command: ["sh","-c","python manage.py migrate --noinput && python bootstrap.py"]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_started}
+  api:
+    <<: *app
+    depends_on: {init: {condition: service_completed_successfully}}
+    ports: ["127.0.0.1:8876:8876"]
+  worker:
+    <<: *app
+    depends_on: {init: {condition: service_completed_successfully}}
+    command: ["celery","-A","backend","worker","--concurrency=2","-l","INFO"]
+  beat:
+    <<: *app
+    depends_on: {init: {condition: service_completed_successfully}}
+    command: ["celery","-A","backend","beat","-l","INFO","-s","private/beatdb"]
+volumes:
+  pg: {}
+  cache: {}
+

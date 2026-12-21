@@ -1,0 +1,330 @@
+{
+  "orders": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 2,
+        "latest": {
+          "name": "库存表整理",
+          "title": "库存表整理",
+          "site": "示例平台",
+          "url": "https://example.org/orders/1",
+          "brief": "按货号合并两张表并列出差异",
+          "when": "今天",
+          "budget": "200–500 元",
+          "bids": 3,
+          "hours": 3.0,
+          "price": 350.0,
+          "currency": "CNY",
+          "fx": 1.0,
+          "cost": 10.0,
+          "quote": "CNY 350",
+          "rate": 96,
+          "quick": false,
+          "proof": "",
+          "open": true,
+          "funded": false,
+          "repeat": false,
+          "pay": "回款周期未知，确认担保、验收和提现条件",
+          "rule": "",
+          "message": "您好，可以按货号合并两张表，报价 CNY 350，含一次修改，两天交付。可否提供脱敏样表？",
+          "risk": "先确认脱敏样本",
+          "parts": [
+            28,
+            20,
+            3,
+            10,
+            5
+          ],
+          "low": true
+        },
+        "created_at": "2026-12-19T14:26:21.735310+08:00",
+        "updated_at": "2026-12-19T14:26:21.759763+08:00",
+        "url": "https://example.org/orders/1",
+        "name": "库存表整理",
+        "status": "已成交",
+        "note": "",
+        "score": 66,
+        "bids": 3,
+        "quick": false,
+        "hourly_cny": 96,
+        "hours": 3.0,
+        "contract_cny": "350.00",
+        "source": 2,
+        "client": 1
+      }
+    ]
+  },
+  "quotes": {
+    "count": 2,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 3,
+        "currency": "CNY",
+        "created_at": "2026-12-19T14:26:21.766197+08:00",
+        "updated_at": "2026-12-19T14:26:21.766205+08:00",
+        "price": "350.00",
+        "message": "含一轮修改。",
+        "snapshot": {},
+        "order": 2,
+        "run": null
+      },
+      {
+        "id": 2,
+        "currency": "CNY",
+        "created_at": "2026-12-19T14:26:21.736000+08:00",
+        "updated_at": "2026-12-19T14:26:21.736006+08:00",
+        "price": "350.00",
+        "message": "您好，可以按货号合并两张表，报价 CNY 350，含一次修改，两天交付。可否提供脱敏样表？",
+        "snapshot": {
+          "fx": 1.0,
+          "low": true,
+          "pay": "回款周期未知，确认担保、验收和提现条件",
+          "url": "https://example.org/orders/1",
+          "bids": 3,
+          "cost": 10.0,
+          "name": "库存表整理",
+          "open": true,
+          "rate": 96,
+          "risk": "先确认脱敏样本",
+          "rule": "",
+          "site": "示例平台",
+          "when": "今天",
+          "brief": "按货号合并两张表并列出差异",
+          "hours": 3.0,
+          "parts": [
+            28,
+            20,
+            3,
+            10,
+            5
+          ],
+          "price": 350.0,
+          "proof": "",
+          "quick": false,
+          "quote": "CNY 350",
+          "title": "库存表整理",
+          "budget": "200–500 元",
+          "funded": false,
+          "repeat": false,
+          "clarity": 15,
+          "message": "您好，可以按货号合并两张表，报价 CNY 350，含一次修改，两天交付。可否提供脱敏样表？",
+          "currency": "CNY"
+        },
+        "order": 2,
+        "run": 2
+      }
+    ]
+  },
+  "runs": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 2,
+        "created_at": "2026-12-19T14:26:21.729507+08:00",
+        "updated_at": "2026-12-19T14:26:21.736346+08:00",
+        "key": "demo",
+        "status": "published",
+        "sources": {
+          "示例平台": [
+            3,
+            "已读取"
+          ]
+        },
+        "errors": [],
+        "finished_at": null
+      }
+    ]
+  },
+  "clients": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 1,
+        "created_at": "2026-12-19T14:26:21.753714+08:00",
+        "updated_at": "2026-12-19T14:26:21.753726+08:00",
+        "name": "示例工作室",
+        "contact": "demo@example.org",
+        "note": "",
+        "follow_at": null,
+        "reminded": false
+      }
+    ]
+  },
+  "candidates": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 2,
+        "created_at": "2026-12-19T14:26:21.730227+08:00",
+        "updated_at": "2026-12-19T14:26:21.730233+08:00",
+        "title": "库存表整理",
+        "url": "https://example.org/orders/1",
+        "bids": 3,
+        "brief": "按货号合并两张表并列出差异",
+        "budget": "200–500 元",
+        "posted": "今天",
+        "run": 2,
+        "source": 2
+      }
+    ]
+  },
+  "payments": {
+    "count": 3,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 3,
+        "created_at": "2026-12-19T14:26:21.775508+08:00",
+        "updated_at": "2026-12-19T14:26:21.775515+08:00",
+        "kind": "refund",
+        "amount_cny": "25.00",
+        "occurred_at": "2026-12-19T14:26:21.775440+08:00",
+        "note": "",
+        "order": 2
+      },
+      {
+        "id": 2,
+        "created_at": "2026-12-19T14:26:21.773759+08:00",
+        "updated_at": "2026-12-19T14:26:21.773766+08:00",
+        "kind": "fee",
+        "amount_cny": "10.00",
+        "occurred_at": "2026-12-19T14:26:21.773687+08:00",
+        "note": "",
+        "order": 2
+      },
+      {
+        "id": 1,
+        "created_at": "2026-12-19T14:26:21.769343+08:00",
+        "updated_at": "2026-12-19T14:26:21.769350+08:00",
+        "kind": "income",
+        "amount_cny": "200.00",
+        "occurred_at": "2026-12-19T14:26:21.769247+08:00",
+        "note": "",
+        "order": 2
+      }
+    ]
+  },
+  "activities": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 1,
+        "created_at": "2026-12-19T14:26:21.760635+08:00",
+        "updated_at": "2026-12-19T14:26:21.760641+08:00",
+        "body": "待评估 → 已成交",
+        "order": 2
+      }
+    ]
+  },
+  "sources": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 2,
+        "created_at": "2026-12-19T14:26:21.729105+08:00",
+        "updated_at": "2026-12-19T14:26:21.729111+08:00",
+        "name": "示例平台",
+        "market": "cn",
+        "enabled": true,
+        "count": 3,
+        "last_check": null,
+        "detail": ""
+      }
+    ]
+  },
+  "notifications": {
+    "count": 1,
+    "next": null,
+    "previous": null,
+    "results": [
+      {
+        "id": 1,
+        "created_at": "2026-12-19T14:26:21.737126+08:00",
+        "updated_at": "2026-12-19T14:26:21.737133+08:00",
+        "body": "批次 #2 已发布 1 份报价",
+        "read": false
+      }
+    ]
+  },
+  "settings/1": {
+    "id": 1,
+    "weights": [
+      35,
+      25,
+      20,
+      10,
+      10
+    ],
+    "created_at": "2026-12-19T14:26:21.729867+08:00",
+    "updated_at": "2026-12-19T14:26:21.729873+08:00",
+    "keywords": "",
+    "exclude": "",
+    "scheduled": true,
+    "provider": "codex",
+    "notify": true
+  },
+  "dashboard": {
+    "orders": 1,
+    "low": 1,
+    "quick": 0,
+    "won": 1,
+    "conversion": 1.0,
+    "stages": {
+      "已成交": 1
+    },
+    "income": 175.0,
+    "expenses": 10.0,
+    "profit": 165.0,
+    "outstanding": 175.0,
+    "pipeline": 0.0,
+    "by_source": {
+      "示例平台": 165.0
+    },
+    "by_month": {
+      "2026-12": 165.0
+    }
+  },
+  "providers": {
+    "provider": "codex",
+    "configured": {
+      "codex": true,
+      "local": false,
+      "openai": false,
+      "gemini": false
+    }
+  },
+  "review": {
+    "items": [
+      {
+        "candidate": 2,
+        "url": "https://example.org/orders/1",
+        "name": "库存表整理",
+        "currency": "CNY",
+        "price": "350.00",
+        "fx": 1,
+        "hours": 3,
+        "cost": 10,
+        "clarity": 15,
+        "open": true,
+        "risk": "先确认脱敏样本",
+        "message": "您好，可以按货号合并两张表，报价 CNY 350，含一次修改，两天交付。可否提供脱敏样表？"
+      }
+    ]
+  }
+}

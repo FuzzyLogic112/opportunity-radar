@@ -1,0 +1,15 @@
+Django>=5.2.6,<5.3
+djangorestframework
+django-filter
+drf-spectacular
+django-cors-headers
+psycopg[binary]
+celery[redis]>=5.5,<6
+channels
+channels-redis
+uvicorn[standard]
+python-dotenv
+httpx
+scrapling[fetchers]==0.4.15
+beautifulsoup4
+psutil
