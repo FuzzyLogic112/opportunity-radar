@@ -96,8 +96,9 @@ def order_data(path,params):
     for k in ('site','status'):
         if params.get(k):rows=[x for x in rows if x[k]==params[k]]
     if params.get('market'):rows=[x for x in rows if ('国内' if x['currency']=='CNY' else '海外')==params['market']]
-    if params.get('low'):rows=[x for x in rows if x['low']]
-    if params.get('fast'):rows=[x for x in rows if x['quick'] and x['proof']]
+    flag=s.BooleanField()
+    if flag.run_validation(params.get('low') or False):rows=[x for x in rows if x['low']]
+    if flag.run_validation(params.get('fast') or False):rows=[x for x in rows if x['quick'] and x['proof']]
     term=params.get('q','').strip().casefold()
     if term:rows=[x for x in rows if term in ' '.join(x[k] for k in ['name','title','site','brief','note']).casefold()]
     order=params.get('ordering','-score')

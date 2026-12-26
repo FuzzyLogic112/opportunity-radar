@@ -30,6 +30,13 @@ class DeskTest(TestCase):
         self.assertIn(b"'=formula",self.api.get('/desk/orders/export/').content)
         view=self.api.post('/desk/views/',dict(name='Demo',query={'low':True} ),format='json').json()
         self.assertEqual(self.api.delete('/desk/views/%d/'%view['id']).status_code,204)
+    def test_boolean_filters(self):
+        for value in ('false','0',''):
+            with self.subTest(value=value):
+                self.assertEqual(self.api.get('/desk/orders/',{'fast':value}).json()['count'],1)
+        self.assertEqual(self.api.get('/desk/orders/?fast=true').json()['count'],0)
+        self.assertEqual(self.api.get('/desk/orders/?low=bad').status_code,400)
+        self.assertIn(b"'=formula",self.api.get('/desk/orders/export/?fast=0').content)
     def test_follow(self):
         result=self.api.patch(self.path,dict(status='待验收',note='样例',remindAt=timezone.now().isoformat()),format='json')
         self.assertEqual(result.json()['status'],'待验收')
